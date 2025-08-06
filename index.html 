@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>¿Qué quiero ser de grande?</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <main>
+        <div class="contenedor">
+            <div class="elemento header">¿Qué quiero ser de grande?</div>
+
+            <div class="elemento sidebar">
+                <h3>Mis datos</h3>
+                <p>Nombre: Sebas Portillo</p>
+                <p>Edad: 17 años</p>
+                <p>Grado: 4to Bach</p>
+                <p>Sección: A</p>
+            </div>
+
+            <div class="elemento contenido">
+                <p>Desde pequeño me ha interesado cómo funcionan las cosas a mi alrededor. Por eso, quiero estudiar Ingeniería Industrial, una carrera que combina ciencia, matemáticas y gestión para hacer que las empresas funcionen mejor y sean más eficientes.<p></p>
+
+                <p>Lo que más me atrae de esta profesión es que los ingenieros industriales pueden trabajar en casi cualquier lugar: fábricas, hospitales, empresas tecnológicas o aeropuertos. Me gusta resolver problemas y pensar en formas de mejorar procesos, y esta carrera me da las herramientas para lograrlo.<p></p>
+
+                <p>Tengo la meta de estudiar en la Universidad del Valle de Guatemala, porque es una de las mejores del país y tiene un enfoque moderno, con acceso a laboratorios, programas de intercambio y clases de alta calidad. Además, he conocido a egresados de ahí que ahora tienen buenos trabajos y eso me motiva mucho.<p></p>
+
+                <p>Para entrar a esta universidad, necesito prepararme bien en matemáticas, física y también desarrollar habilidades de liderazgo. También debo tener disciplina, ya que es una carrera exigente, pero estoy dispuesto a dar mi máximo esfuerzo para lograrlo.<p></p>
+
+                <p>En el futuro me gustaría trabajar en una empresa grande, ayudando a mejorar su productividad o incluso crear mi propio negocio. Me imagino viajando, aprendiendo de otras culturas y aplicando lo aprendido en la carrera para generar un impacto positivo en mi entorno.<p></p>
+
+            </div>
+
+            <div class="elemento footer">Sebas Portillo - 4to Bachillerato A</div>
+        </div>
+    </main>
+</body>
+</html>
